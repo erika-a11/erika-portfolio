@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Erika Guragain — QA Intern</title>
+<title>Erika Guragain — QA Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -197,7 +197,7 @@ footer{border-top:1px solid var(--line);margin-top:5rem;padding-top:1.25rem;disp
       '<div class="img"><span>'+p.title+'<br>(add image)</span><img src="'+p.image+'" alt="Screenshot of '+p.title+'" onerror="this.remove()"></div>'+
       '<div class="info"><p class="yr">'+p.year+'</p><h3>'+p.title+'</h3><p>'+p.summary+'</p>'+
       '<ul class="tags">'+p.tags.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul>'+
-      '<a class="go" href="'+p.link+'">View project &rarr;</a></div></article>';
+      '<a class="go" href="'+p.link+'" target="_blank" rel="noopener">View on GitHub &rarr;</a></div></article>';
   }).join('');
 
   var c = S.contact;

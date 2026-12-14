@@ -13,10 +13,10 @@ An editorial-style personal portfolio for Erika Guragain, QA Intern. Plain HTML,
 
 ## Editing content
 
-Everything you'd want to change lives in `config.js`. Entries marked `PLACEHOLDER` (projects, dates, location, email, LinkedIn and GitHub URLs) should be replaced with real details.
+Everything you'd want to change lives in `config.js`. Projects link to their GitHub repositories, and contact links point to her email, LinkedIn and GitHub.
 
 - Profile photo: replace `assets/photo.jpg`
-- Project images: add `assets/project1.jpg`, `assets/project2.jpg`, ... (a labeled placeholder shows until they exist)
+- Project images: `assets/project1.png`, `assets/project2.png`, `assets/project3.png` (a labeled placeholder shows if one is missing)
 
 ## Run locally
 
